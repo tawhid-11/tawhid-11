@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Md. TauhidIslam</h1>
-<h3 align="center"> Passionate about Software Engineering | Machine Learning | Full-Stack Software Development. Interested in AI and Cybersecurity. I recently completed a B.Sc. in Computer Science & Engineering.  Exploring .NET, Python, Angular, SQL Server</h3>
+<h3 align="center"> Software Engineer | Full-Stack Developer (.NET, Angular, SQL Server) | Passionate about AI, Machine Learning & Cybersecurity</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=tawhid-11&label=Profile%20views&color=0e75b6&style=flat" alt="tawhid-11" /> </p>
 
